@@ -19,7 +19,7 @@ I will count the files using a for loop to report the file name of each file (wi
 
 Once I populate this shell script and exit the text editor, I execute it with the following command.
 
-`sh count_seqs.txt`
+`sh count_seqs.sh`
 
 This command should report the following output.
 
