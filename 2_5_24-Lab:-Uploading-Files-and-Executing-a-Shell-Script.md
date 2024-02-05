@@ -5,6 +5,7 @@ This document demonstrates how I upload a file to the sphinx.ag.utk.edu and exec
 Files can be uploaded to sphinx using the `scp` command.
 
 `scp testfile1.fasta jturne88@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/turner/
+
 scp testfile2.fasta jturne88@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/turner/`
 
 ### Writing and executing a simple shell script
