@@ -17,7 +17,7 @@ I will count the files using a for loop to report the file name of each file (wi
 
 `for FILE in *.fasta; do echo $FILE; grep -c '>' $FILE; done`
 
-Once you populate this shell script and exit the text editor, I execute it with the following command.
+Once I populate this shell script and exit the text editor, I execute it with the following command.
 
 `sh count_seqs.txt`
 
