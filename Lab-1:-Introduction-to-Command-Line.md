@@ -32,13 +32,11 @@ Write text
 `scp Myfile_1.txt jturne88@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/turner/Commandline_Lab/`
 
 #11.
-`conda create -n gdown
-conda activate gdown
-conda install conda-forge::gdown
+`conda create -n gdown; 
+conda activate gdown; 
+conda install conda-forge::gdown; 
 gdown --no-check-certificate --folder 16h_3oraFxa86hLOPIledpJvVLznD1qlj`
-
 OR
-
 `scp -r Data jturne88@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/turner/Commandline_Lab/Data`
 
 #13.
@@ -46,6 +44,8 @@ OR
 
 #14.
 `more mgGenes.txt`
+OR
+`less mgGenes.txt`
 
 #15.
 `wc -l mgGenes.txt`
