@@ -48,7 +48,7 @@ OR
 `less mgGenes.txt`
 
 #15.
-`wc -l mgGenes.txt`
+`wc -l mgGenes.txt` OR `grep -c '_' mgGenes.txt`
 
 #16.
 `head -n 10 mgGenes.txt
