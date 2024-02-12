@@ -81,4 +81,4 @@ Some gene names contain '-' character (5th column).
 `wc -l Plus_genes.txt; wc -l Minus_genes.txt`
 
 # 25.
-`exit`
+`head -n 250 mgGenes.txt | tail -n 1`
