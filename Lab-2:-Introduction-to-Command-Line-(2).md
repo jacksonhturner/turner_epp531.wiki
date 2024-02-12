@@ -1,4 +1,4 @@
-This document details the steps necessary for the completion of Lab 1 of EPP531.
+This document details the steps necessary for the completion of Lab 2 of EPP531.
 
 ###1. 
 `wget https://www.arabidopsis.org/download_files/Genes/TAIR10_genome_release/TAIR10_chromosome_files/TAIR10_chr_all.fas.gz`
