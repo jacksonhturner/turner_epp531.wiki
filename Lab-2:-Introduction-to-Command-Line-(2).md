@@ -27,4 +27,5 @@ This document details the steps necessary for the completion of Lab 2 of EPP531.
 ###9.
 
 ###10.
+Run danio vs arabidopsis. 
 
