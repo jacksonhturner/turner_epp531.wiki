@@ -78,7 +78,7 @@ Some gene names contain '-' character (5th column).
 `grep -e '-' mgGenes.txt | cut -f 1-4 > Minus_genes.txt;`
 
 # 24.
-`wc -l Plus_genes.txt; wc -l Minus_genes.txt`
+`wc -l Plus_genes.txt' wc -l Minus_genes.txt`
 
 # 25.
 `head -n 250 mgGenes.txt | tail -n 1`
