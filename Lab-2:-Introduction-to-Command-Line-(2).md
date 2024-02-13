@@ -37,7 +37,7 @@ This document details the steps necessary for the completion of Lab 2 of EPP531.
 
 
 
-## HW portion of Lab 2: run the same commands using program "Diamond" (10)
+## HW portion of Lab 2: run the same commands using the program "Diamond" (10)
 
 The documentation provided below is designed to fulfill the homework assignment for Lab 2, where I leverage diamond blastp to compare zebrafish and arabidopsis protein sequences. The processes described here are executed in `/pickett_sphinx/projects/EPP531_AGA/turner/Lab2`.
 
