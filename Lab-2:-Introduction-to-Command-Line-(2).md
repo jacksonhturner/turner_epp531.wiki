@@ -29,7 +29,10 @@ Downloading the zebrafish protein sequences.
 
 ### 9. Discuss the results.
 
-### 10. Run the same commands using program "Diamond".
+
+
+
+## 10. Run the same commands using program "Diamond".
 
 The documentation provided below is designed to fulfill the homework assignment for Lab 2, where I leverage diamond blastp to compare zebrafish and arabidopsis protein sequences. The processes described here are executed in `/pickett_sphinx/projects/EPP531_AGA/turner/Lab2`.
 
@@ -73,4 +76,4 @@ The .tsv file reported by diamond provides 12 columns to allow for the interpret
 
 5.) Concluding thoughts
 
-Diamond is an invaluable tool for pairwise sequence comparison when using an amino acid reference. Its speed, reported as 100,000x faster than BLAST, and customizability set it apart from existing protein sequence aligners. These strengths provide it a multitude of use cases, including metagenomics and systematics. Further information concerning diamond is available for public use [through its github page](https://github.com/bbuchfink/diamond).
+Diamond is an invaluable tool for pairwise sequence comparison when using an amino acid reference. Its speed, reported as 100,000x faster than BLAST, and customizability set it apart from existing protein sequence aligners. These strengths provide it a variety of use cases, including metagenomics and systematics. Further information concerning diamond is available for public use [through its github page](https://github.com/bbuchfink/diamond).
