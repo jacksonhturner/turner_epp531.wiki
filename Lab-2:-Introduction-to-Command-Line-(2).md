@@ -65,7 +65,7 @@ Similar to BLAST, diamond utilizes a `blastp` function to align amino acid seque
 
 The query sequence cannot be aligned due to the presence of the ' ' character in at least one sequence. To resolve this error, I used the `sed` command to replace all instances of ' ' with '_'. 
 
-`sed 's/ /_/g` Araport11_pep_20220914.aa > 2Araport11_pep_20220914.aa`
+`sed 's/ /_/g' Araport11_pep_20220914.aa > 2Araport11_pep_20220914.aa`
 
 Once all ' ' characters have been removed from the query, `blastp` may be executed successfully.
 
