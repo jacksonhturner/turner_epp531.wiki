@@ -79,6 +79,6 @@ A small selection of amino acid sequence alignment statistics may be viewed usin
 
 The .tsv file reported by diamond provides 12 columns to allow for the interpretation of pairwise alignment results. A guide to the interpretation of each column is publicly available [through this link](https://github.com/bbuchfink/diamond/wiki/1.-Tutorial).
 
-5.) Concluding thoughts
+**5.) Concluding thoughts**
 
 Diamond is an invaluable tool for pairwise sequence alignment when using an amino acid reference. Its speed, reported as 100,000x faster than BLAST, and customizability set it apart from existing protein sequence aligners. These strengths provide it a variety of use cases, including metagenomics and systematics. Further information concerning diamond is available for public use [through its github page](https://github.com/bbuchfink/diamond).
