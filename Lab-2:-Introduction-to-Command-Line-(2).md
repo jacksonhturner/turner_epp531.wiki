@@ -5,34 +5,34 @@ This document details the steps necessary for the completion of Lab 2 of EPP531.
 
 ## In-class portion of Lab 2 (1-9)
 
-### 1. Download the arabidopsis genome.
+**1. Download the arabidopsis genome.**
 `wget https://www.arabidopsis.org/download_files/Genes/TAIR10_genome_release/TAIR10_chromosome_files/TAIR10_chr_all.fas.gz`
 
-### 2. Unzip/decompress the file.
+**2. Unzip/decompress the file.**
 `gunzip TAIR10_chr_all.fas.gz`
 
-### 3. See what the genome looks like.
+**3. See what the genome looks like.**
 `less TAIR10_chr_all.fas`
 
-### 4. Count the number of chromosomes.
+**4. Count the number of chromosomes.**
 `grep -c '>' TAIR10_chr_all.fas`
 
-### 5. Download the protein sequences.
+**5. Download the protein sequences.**
 `wget https://www.arabidopsis.org/download_files/Genes/TAIR10_genome_release/TAIR10_chromosome_files/TAIR10_chr_all.fas.gz`
 
-### 6. Loading the program "Blast"
+**6. Loading the program "Blast"**
 `spack load blast-plus`
 
-Downloading the zebrafish protein sequences.
+**Downloading the zebrafish protein sequences.**
 `curl -o zebrafish.1.protein.faa.gz -L https://osf.io/68mgf/download`
 
-### 7. Make a database for blast.
+**7. Make a database for blast.**
 `makeblastdb -in zebrafish.1.protein.faa -title Danio -dbtype prot -out danio`
 
-### 8. Run blast to compare "mgProteome.fasta" peptide sequence to Zebrafish database.
+**8. Run blast to compare "mgProteome.fasta" peptide sequence to Zebrafish database.**
 `blastp -query ../Lab1/Data/mgProteome.fasta -db danio -out proteins_blastp.txt`
 
-### 9. Discuss the results.
+**9. Discuss the results.**
 
 
 
