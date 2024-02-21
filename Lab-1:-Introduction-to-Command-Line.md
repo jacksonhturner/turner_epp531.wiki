@@ -32,10 +32,12 @@ Write text
 `scp Myfile_1.txt jturne88@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/turner/Commandline_Lab/`
 
 # 11.
-`conda create -n gdown; 
+```
+conda create -n gdown; 
 conda activate gdown; 
 conda install conda-forge::gdown; 
-gdown --no-check-certificate --folder 16h_3oraFxa86hLOPIledpJvVLznD1qlj`
+gdown --no-check-certificate --folder 16h_3oraFxa86hLOPIledpJvVLznD1qlj
+```
 OR
 `scp -r Data jturne88@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/turner/Commandline_Lab/Data`
 
@@ -51,8 +53,10 @@ OR
 `wc -l mgGenes.txt` OR `grep -c 'MG' mgGenes.txt`
 
 # 16.
-`head -n 10 mgGenes.txt
-tail -n 10 mgGenes.txt`
+```
+head -n 10 mgGenes.txt
+tail -n 10 mgGenes.txt
+```
 
 # 17.
 `grep -c '+' mgGenes.txt`
