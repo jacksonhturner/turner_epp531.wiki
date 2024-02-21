@@ -4,8 +4,10 @@ This document demonstrates how I upload a file to the sphinx.ag.utk.edu and exec
 
 Files can be uploaded to sphinx using the `scp` command.
 
-`scp testfile1.fasta jturne88@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/turner/`
-`scp testfile2.fasta jturne88@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/turner/`
+```
+scp testfile1.fasta jturne88@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/turner/
+scp testfile2.fasta jturne88@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/turner/
+```
 
 ### Writing and executing a simple shell script
 
@@ -23,9 +25,11 @@ Once I populate this shell script and exit the text editor, I execute it with th
 
 This command should report the following output.
 
-`testfile1.fasta
+```
+testfile1.fasta
 11
 testfile2.fasta
-4`
+4
+```
 
 ![](https://news.yahoo.com/furry-fans-why-prairie-dogs-39-wave-39-001012660.html)
