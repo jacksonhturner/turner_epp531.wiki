@@ -80,9 +80,20 @@ Consider the following when interpreting fastqc results:
 * Sequence duplication levels: sometimes RNA will be chopped up in Hi-C data, don't want lots of duplications in Illumina data, we want duplications in RNA-Seq data.
 * Overrepresented sequences and adapter content are pretty self-explanatory.
 
+# ADD FASTQC AND LONGQC HTML FILES HERE
+
+### Downsampling Reads
+
+To find number of reads for simulated coverage to use, take number of reads, divide by coverage, then multiply by desired coverage. The result is the number of reads required to simulate a provided coverage value. My assigned simulated coverage is 60x. There are 5450316 total reads and a known coverage of 103x. I find the number of reads by dividing the total number of reads by the actual coverage, and then multiplying the result by the desired coerage. To accomplish this, I will perform the following commands:
+
+```
+spack load /yfui77z
+seqtk sample -s100 sassafras_samtools_HiFI_reads.fq 3174941 > sassafras_downsampled_reads.fqseqtk sample -s100  number_of_sequences output
+```
+
 ### Assembly
 
-I will first use Hifi data to assemble the sassafras genome with the following command:
+I will first use Hifi data to assemble the sassafras genome with the following command. I create a shell script and add the following inside and then run the command.
 
 ```
 /sphinx_local/software/hifiasm/hifiasm \
@@ -91,14 +102,15 @@ I will first use Hifi data to assemble the sassafras genome with the following c
 --hg-size 800m \
 sassafras_samtools_HiFI_reads.fq
 ```
-I will first use Hifi (PacBio) data in conjunction with Hi-C (Illumina) data to assemble the sassafras genome with the following command:
+
+I will then use Hifi (PacBio) data in conjunction with Hi-C (Illumina) data to assemble the sassafras genome with the following command using the downsampled reads. This will be written and executed through a shell script per the prior command.
 
 ```
 /sphinx_local/software/hifiasm/hifiasm \
--o Sassafras_V1.0_with_Hi-C \
+-o Sassafras_V1.0_with_Hi-C-60X \
 -t 4 \
 --hg-size 800m \
 --h1 salbidum01_1334141_S3HiC_R1.fastq.gz \
 --h2 salbidum01_1334141_S3HiC_R2.fastq.gz \
-sassafras_samtools_HiFI_reads.fq
+sassafras_downsampled_reads.fq
 ```
