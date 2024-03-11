@@ -22,7 +22,7 @@ in=Sassafras_V1.0_with_Hi-C_30X.hic.hap2.p_ctg.fasta \
 > Sassafras_V1.0_with_Hi-C_30X.hic.hap2.p_ctg.stats.txt
 ```
 
-IMAGES GO HERE
+![](https://github.com/jacksonhturner/turner_epp531/blob/main/EPP_531_assembly_stats.png)
 
 View results with `nano`. N/L50 are popular assembly statistics, high N50 and low L50 are generally best. Lower number of contigs with lots of base pairs is generally best as well. These results suggest the haplotype assemblies are imbalanced and, by comparing these assembly stats with others created through different parameters, reveal that the parameters selected for this project are suboptimal.
 
