@@ -80,7 +80,9 @@ Consider the following when interpreting fastqc results:
 * Sequence duplication levels: sometimes RNA will be chopped up in Hi-C data, don't want lots of duplications in Illumina data, we want duplications in RNA-Seq data.
 * Overrepresented sequences and adapter content are pretty self-explanatory.
 
-# ADD FASTQC AND LONGQC HTML FILES HERE
+[R1 FastQC Results](https://github.com/jacksonhturner/turner_epp531/blob/main/salbidum01_1334141_S3HiC_R1_fastqc.html)
+[R2 FastQC Results](https://github.com/jacksonhturner/turner_epp531/blob/main/salbidum01_1334141_S3HiC_R2_fastqc.html)
+[LongQC Results](https://github.com/jacksonhturner/turner_epp531/blob/main/longqc_summary.html)
 
 ### Downsampling Reads
 
