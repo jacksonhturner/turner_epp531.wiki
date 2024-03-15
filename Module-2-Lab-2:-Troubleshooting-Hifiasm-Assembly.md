@@ -36,7 +36,7 @@ Complete genome assemblies should contain a low number of long contigs, as oppos
 
 ### Removing Mitochondrial/Plastome DNA
 
-Next, chloroplast and mitochondrial sequences must be removed from assemblies. Download camphor plant mitochondria and sassafras plastome.
+Next, chloroplast and mitochondrial sequences must be removed from assemblies. Download the camphor plant mitochondrion and sassafras plastome.
 
 ```
 scp C_camphor_plastome.fasta jturne88@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/turner/M2Lab2/analysis
