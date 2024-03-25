@@ -1,0 +1,44 @@
+BUSCO (universal single copy orthologs) is a tool used to assess assembly completeness by checking if essential genes are present within an assembly. We will do this with one of the previously assembled sassafras haplotypes. 
+
+```
+ln -s /pickett_sphinx/projects/EPP531_AGA/turner/M2Lab2/analysis/Sassafras_V1.0_with_Hi-C_0.5.hic.hap1.p_ctg.fasta /pickett_sphinx/projects/EPP531_AGA/turner/M3Lab1/BUSCO
+
+conda activate busco
+
+cd /pickett_sphinx/projects/EPP531_AGA/turner/M3Lab1/BUSCO
+
+busco -i Sassafras_V1.0_with_Hi-C_0.5.hic.hap1.p_ctg.fasta -m genome -l embryophyta -c 5 -o busco_results
+```
+
+View the output by DOING THIS:
+
+```
+
+```
+
+Remove organellar DNA from the assembly by mapping with minimap2. Start with Chloroplast:
+
+```
+spack load minimap2
+
+minimap2 -t 5 -x asm5 S_albidum_plastome.fasta ../BUSCO/Sassafras_V1.0_with_Hi-C_0.5.hic.hap1.p_ctg.fasta > Sassafras_cp_alignment.paf
+s_cp_alignment.paf
+```
+
+Use custom python scripts to remove matching contigs from assembly.
+
+```
+cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Busco/find_scaffolds_by_paf_coverage.py .
+cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Busco/remove_contigs_by_name.py .
+
+python3 find_scaffolds_by_paf_coverage.py Sassafras_cp_alignment.paf > Alignment_list.txt
+python remove_contigs_by_name.py Alignment_list.txt ../BUSCO/Sassafras_V1.0_with_Hi-C_0.5.hic.hap1.p_ctg.fasta
+mv ../BUSCO/Sassafras_V1.0_with_Hi-C_0.5.hic.hap1.p_ctg.fasta Sassafras_hap1_cp_removed.fasta
+```
+
+Do the same to remove the mitochondria.
+
+```
+minimap2 -t 5 -x asm20 C_camphora_mito.fasta Sassafras_hap1_cp_removed.fasta > Alignment2.paf
+```
+
