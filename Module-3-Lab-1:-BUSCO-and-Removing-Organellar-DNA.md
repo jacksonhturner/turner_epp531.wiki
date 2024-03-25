@@ -40,5 +40,8 @@ Do the same to remove the mitochondria.
 
 ```
 minimap2 -t 5 -x asm20 C_camphora_mito.fasta Sassafras_hap1_cp_removed.fasta > Alignment2.paf
+python3 find_scaffolds_by_paf_coverage.py Alignment2.paf > Alignment2.txt
+python remove_contigs_by_name.py Alignment2.txt Sassafras_hap1_cp_removed.fasta
+mv Sassafras_hap1_cp_removed.fasta Sassafras_hap1_no_organelles.fasta
 ```
 
