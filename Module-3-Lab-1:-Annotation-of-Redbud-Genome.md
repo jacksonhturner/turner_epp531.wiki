@@ -1,6 +1,13 @@
 This code attempts to describe the annotation of the redbud genome. 
 
+Create the analysis directory.
+
+```
+mkdir RepeatModeler
+```
+
 Soft link the redbud genome into the analysis directory.
+
 ```
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Genome_Hap2.fasta .
 ```
