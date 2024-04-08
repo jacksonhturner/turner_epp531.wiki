@@ -10,9 +10,19 @@ cd /pickett_sphinx/projects/EPP531_AGA/turner/M3Lab1/BUSCO
 busco -i Sassafras_V1.0_with_Hi-C_0.5.hic.hap1.p_ctg.fasta -m genome -l embryophyta -c 5 -o busco_results
 ```
 
-View the output by DOING THIS:
-
+Below is the output from BUSCO:
 ```
+        --------------------------------------------------
+        |Results from dataset embryophyta_odb10           |
+        --------------------------------------------------
+        |C:99.0%[S:5.1%,D:93.9%],F:0.4%,M:0.6%,n:1614     |
+        |1597   Complete BUSCOs (C)                       |
+        |82     Complete and single-copy BUSCOs (S)       |
+        |1515   Complete and duplicated BUSCOs (D)        |
+        |7      Fragmented BUSCOs (F)                     |
+        |10     Missing BUSCOs (M)                        |
+        |1614   Total BUSCO groups searched               |
+        --------------------------------------------------
 
 ```
 
