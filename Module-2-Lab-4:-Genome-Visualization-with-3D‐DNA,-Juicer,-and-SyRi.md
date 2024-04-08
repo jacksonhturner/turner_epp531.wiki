@@ -1,4 +1,4 @@
-This code attempts to leverage a software pipeline to ultimately create a synteny map between two haplotypes of the dogwood cultivar Cherokee Brave. 
+This code attempts to leverage a software pipeline to ultimately generate a polished sassafras assembly from Hi-C data and to create a synteny map between two haplotypes of the dogwood cultivar Cherokee Brave. 
 
 ## Part 1: 3D-DNA
 
