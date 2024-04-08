@@ -38,7 +38,7 @@ bash /pickett_shared/software/3d-dna-201008/finalize/finalize-output-w-stats.sh 
         Your_Assembly.final.asm \
         Your_Assembly.final.fasta \
         final \
-        >& Your_Assembly.3d_dna_final.out
+        >& assembly-CP_filtered.fasta.filtered.out
 ```
 
 Review the `Juicebox` documentation available at `https://github.com/aidenlab/Juicebox`. Use it to fix the assembly, but if needed, run the following script:
