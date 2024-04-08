@@ -5,3 +5,4 @@
 * [Module 2 Lab 2](https://github.com/jacksonhturner/turner_epp531/wiki/Module-2-Lab-2:-Troubleshooting-Hifiasm-Assembly)
 * [Module 2 Lab 3](https://github.com/jacksonhturner/turner_epp531/wiki/Module-3-Lab-1:-BUSCO-and-Removing-Organellar-DNA)
 * [Module 2 Lab 4](https://github.com/jacksonhturner/turner_epp531/wiki/Module-2-Lab-4:-3D%E2%80%90DNA,-Juicer,-and-SyRi)
+* [Module 3 Lab 1](https://github.com/jacksonhturner/turner_epp531/wiki/Module-3-Lab-1:-Annotation-of-Redbud-Genome)
