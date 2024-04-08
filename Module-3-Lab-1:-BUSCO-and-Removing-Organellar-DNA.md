@@ -45,3 +45,12 @@ python remove_contigs_by_name.py Alignment2.txt Sassafras_hap1_cp_removed.fasta
 mv Sassafras_hap1_cp_removed.fasta Sassafras_hap1_no_organelles.fasta
 ```
 
+Rerun BUSCO to visualize the impact of removing organellar DNA.
+
+```
+conda activate busco
+busco -i Sassafras_hap1_no_organelles.fasta -m genome -l embryophyta -c 5 -o busco_results
+```
+
+
+
