@@ -106,3 +106,5 @@ plotsr --sr syri.out --genomes genomes.txt -o ChBrave_chr9-vs-K2_chr9.png -H 8 -
 
 conda deactivate
 ```
+
+![](https://github.com/jacksonhturner/turner_epp531/blob/main/ChBrave_chr9-vs-K2_chr9.png)
