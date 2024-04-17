@@ -70,7 +70,7 @@ SRR957672
 Merge paired end files into one file (and single end files into one file too) and gzip it.
 
 ```
-cat ERR706845_1.fastq >> paired_end_reads.fastq; cat ERR706845_2.fastq >> paired_end_reads.fastq
+cat ERR706845_1.fastq >> paired_end_reads_R1.fastq; cat ERR706845_2.fastq >> paired_end_reads_R2.fastq
 gzip paired_end_reads.fastq
 
 cat SRR1909126.fastq >> single_end_reads.fastq; cat SRR1909127.fastq >> single_end_reads.fastq; cat SRR957672.fastq >> single_end_reads.fastq
