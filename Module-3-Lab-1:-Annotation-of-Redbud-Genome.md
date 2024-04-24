@@ -104,4 +104,68 @@ STAR \
 >& star_hap2.out
 ```
 
+## BRAKER
+
+Use BRAKER, an automated pipeline, to annotate masked genome. First, create analysis directory and navigate to it.
+```
+mkdir /pickett_sphinx/projects/EPP531_AGA/turner/M3Lab1/Braker
+cd /pickett_sphinx/projects/EPP531_AGA/turner/M3Lab1/Braker
+```
+
+Copy braker input files into directory.
+```
+cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Ragtag_Salsa_Hap2.masked.fasta .
+cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Hap1-rna_Aligned.sortedByCoord.out.bam .
+```
+
+Download the orthoDB database for plants.
+```
+wget https://bioinf.uni-greifswald.de/bioinf/partitioned_odb11/Viridiplantae.fa.gz
+
+#gunzip
+gunzip Viridiplantae.fa.gz
+```
+
+Set a path for braker and augustus config files per the following:
+```
+export BRAKER_SIF=/sphinx_local/images/braker3_latest.sif
+export AUGUSTUS_CONFIG_PATH=/home/lyadav/miniconda3/envs/busco/config
+echo $AUGUSTUS_CONFIG_PATH
+```
+
+Set a path for augustus config file in interactive singularity shell.
+```
+singularity shell -B $PWD $BRAKER_SIF
+export AUGUSTUS_CONFIG_PATH=/home/lyadav/miniconda3/envs/busco/config
+echo $AUGUSTUS_CONFIG_PATH
+
+#Exit the interactive shell
+Ctrl + D
+```
+
+Make directory for braker output.
+```
+mkdir braker_hap1
+```
+
+Create a shell script to run braker.
+```
+nano run_braker2.sh
+#Fill it in with this:
+singularity exec -B $PWD /sphinx_local/images/braker3_latest.sif braker.pl --genome=Redbud_Ragtag_Salsa_Hap2.masked.fasta \
+--bam=Redbud_Hap1-rna_Aligned.sortedByCoord.out.bam \
+--prot_seq=Viridiplantae.fa \
+--workingdir=braker_hap1 \
+--threads 5 \
+--useexisting \
+--gff3 \
+--AUGUSTUS_CONFIG_PATH $AUGUSTUS_CONFIG_PATH \
+--species=Ccanadensis
+```
+
+Run braker.
+```
+run_braker2.sh
+```
+
 
