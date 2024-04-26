@@ -168,4 +168,10 @@ Run braker.
 run_braker2.sh
 ```
 
+Braker provided a `braker.aa` protein file. We'll run BUSCO on this file to check it for completeness with the following:
+```
+cd /pickett_sphinx/projects/EPP531_AGA/turner/M3Lab1/Braker/braker_hap1/
+conda activate busco
+busco --mode proteins -i braker.aa -o braker_aa_busco -l embryophyta -c 4
+```
 
