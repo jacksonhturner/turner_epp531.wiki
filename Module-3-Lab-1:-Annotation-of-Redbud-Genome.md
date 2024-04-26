@@ -175,3 +175,18 @@ conda activate busco
 busco --mode proteins -i braker.aa -o braker_aa_busco -l embryophyta -c 4
 ```
 
+Upon running BUSCO, the output is the following:
+```
+        --------------------------------------------------
+        |Results from dataset embryophyta_odb10           |
+        --------------------------------------------------
+        |C:72.5%[S:65.9%,D:6.6%],F:2.1%,M:25.4%,n:1614    |
+        |1171   Complete BUSCOs (C)                       |
+        |1064   Complete and single-copy BUSCOs (S)       |
+        |107    Complete and duplicated BUSCOs (D)        |
+        |34     Fragmented BUSCOs (F)                     |
+        |409    Missing BUSCOs (M)                        |
+        |1614   Total BUSCO groups searched               |
+        --------------------------------------------------
+```
+
