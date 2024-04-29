@@ -190,3 +190,36 @@ Upon running BUSCO, the output is the following:
         --------------------------------------------------
 ```
 
+## EnTAP
+
+Make and enter analysis directory for EnTAP.
+```
+mkdir /pickett_sphinx/projects/EPP531_AGA/turner/M3Lab1/EnTAP
+cd /pickett_sphinx/projects/EPP531_AGA/turner/M3Lab1/EnTAP
+```
+
+Copy the braker protein file and enter it into the new directory and rename it.
+```
+cp /pickett_sphinx/projects/EPP531_AGA/turner/M3Lab1/Braker/braker_hap1/braker_aa_busco .
+mv braker.aa Ccanadensis_protein_hap1.fasta
+```
+
+Load necessary dependencies.
+```
+spack load h7fm4ww #diamond
+spack load rsem
+spack load interproscan
+spack load transdecoder
+```
+
+Run EnTAP.
+```
+/sphinx_local/software/EnTAP-1.0.0/bin/EnTAP \
+--runP \
+-i Ccanadensis_protein_hap1.fasta \
+--ini /sphinx_local/software/EnTAP-1.0.0/entap_config_Oct2023.ini \
+-d /sphinx_local/software/EnTAP-1.0.0/bin/uniprot_sprot.dmnd \
+-t 5
+```
+
+
