@@ -129,14 +129,14 @@ gunzip Viridiplantae.fa.gz
 Set a path for braker and augustus config files per the following:
 ```
 export BRAKER_SIF=/sphinx_local/images/braker3_latest.sif
-export AUGUSTUS_CONFIG_PATH=/home/lyadav/miniconda3/envs/busco/config
+export AUGUSTUS_CONFIG_PATH=/home/jturne88/miniconda3/envs/busco/config
 echo $AUGUSTUS_CONFIG_PATH
 ```
 
 Set a path for augustus config file in interactive singularity shell.
 ```
 singularity shell -B $PWD $BRAKER_SIF
-export AUGUSTUS_CONFIG_PATH=/home/lyadav/miniconda3/envs/busco/config
+export AUGUSTUS_CONFIG_PATH=/home/jturne88/miniconda3/envs/busco/config
 echo $AUGUSTUS_CONFIG_PATH
 
 #Exit the interactive shell
